@@ -31,7 +31,7 @@ Loan Approval Dataset
 
 Model Accuracy
 
-79.67%
+85%
 
 Developer
 
